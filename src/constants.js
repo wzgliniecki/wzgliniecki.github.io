@@ -51,11 +51,21 @@ export const TECHNOLOGIES = [
   //   stackPart: "language",
   //   iconName: "elixir",
   // },
-  // {
-  //   iconTitle: "C",
-  //   stackPart: "language",
-  //   iconName: "c",
-  // },
+  {
+   iconTitle: "C",
+    stackPart: "language",
+    iconName: "c",
+  },
+    {
+    iconTitle: "ruby",
+    stackPart: "language",
+    iconName: "ruby",
+  },
+  {
+    iconTitle: "Ruby on Rails",
+    stackPart: "backend",
+    iconName: "rubyonrails",
+  },
   // {
   //   iconTitle: "csharp",
   //   stackPart: "language",
@@ -106,11 +116,11 @@ export const TECHNOLOGIES = [
     stackPart: "other",
     iconName: "polars",
   },
-  {
-    iconTitle: "Expo",
-    stackPart: "other",
-    iconName: "expo",
-  },
+  // {
+  //   iconTitle: "Expo",
+  //   stackPart: "other",
+  //   iconName: "expo",
+  // },
   // {
   //   iconTitle: "Phoenix",
   //   stackPart: "backend",
@@ -166,4 +176,14 @@ export const TECHNOLOGIES = [
     stackPart: "language",
     iconName: "cplusplus",
   },
+  // {
+  //   iconTitle: "raylib",
+  //   stackPart: "other",
+  //   iconName: "raylib",
+  // },
+  // {
+  //   iconTitle: "rich",
+  //   stackPart: "other",
+  //   iconName: "rich",
+  // },
 ];
