@@ -20,6 +20,10 @@ const matches = Object.values(
   }),
 );
 const allProjects = Object.values(matches);
+
+const projects = allProjects.filter(
+  (project) => project.frontmatter.isPrivate === false
+);
 ---
 
 <MainLayout>
@@ -104,29 +108,32 @@ const allProjects = Object.values(matches);
       <SkillSection stackPart={"other"} sectionTitle={"OTHER"} />
     </div>
   </div>
-  <div id="projects">
-    {
-      allProjects
-        .filter((project) => project.frontmatter.isPrivate === false)
-        .map((project) => {
-          return (
-            <div
-              class="min-h-screen flex items-center justify-center snap-center"
-              id={project.frontmatter.projectTitle}
-            >
-              <div class="min-h-80">
-                <ProjectCard
-                  projectTitle={project.frontmatter.projectTitle}
-                  projectLogo={project.frontmatter.projectLogo}
-                  mainRepo={project.frontmatter.mainRepo}
-                  demoLink={project.frontmatter.demoLink}
-                  technologiesList={project.frontmatter.technologiesList}
-                  projectDescription={project.frontmatter.description}
-                />
-              </div>
-            </div>
-          );
-        })
-    }
-  </div>
+<div 
+  id="projects"
+  class="min-h-screen pt-24 px-6 max-w-5xl mx-auto flex flex-col divide-y divide-gray-300"
+>
+  {projects.map(project => (
+    <div 
+      class="py-4 flex items-start justify-between cursor-pointer group"
+      data-project-id={project.frontmatter.projectTitle}
+    >
+      <div class="flex-1">
+        <h3 class="text-lg font-semibold text-gray-900 group-hover:text-blue-600 transition">
+          {project.frontmatter.projectTitle}
+        </h3>
+
+        <p class="text-gray-600 mt-1 text-sm">
+          {project.frontmatter.shortDescription}
+        </p>
+      </div>
+
+      <a 
+        class="text-gray-500 group-hover:text-blue-600 transition ml-4"
+        aria-label="Szczegóły projektu"
+      >
+        <IconWrapper iconSet="lucide" iconName="arrow-right" classes="w-6 h-6" />
+      </a>
+    </div>
+  ))}
+</div>
 </MainLayout>
