@@ -14,15 +14,15 @@
     "@astrojs/sitemap": "^3.7.3",
     "@iconify-json/lucide": "^1.2.26",
     "@tailwindcss/vite": "^4.0.6",
-    "astro": "^7.0.2",
+    "astro": "^7.0.3",
     "astro-icon": "^1.1.2",
-    "astro-seo": "^0.8.4",
+    "astro-seo": "^1.1.0",
     "tailwindcss": "^4.0.6"
   },
   "devDependencies": {
-    "@iconify-json/simple-icons": "^1.2.24",
-    "daisyui": "^5.0.0-beta.9",
-    "prettier": "^3.5.1",
+    "@iconify-json/simple-icons": "^1.2.87",
+    "daisyui": "^5.5.23",
+    "prettier": "^3.8.4",
     "prettier-plugin-astro": "^0.14.1"
   }
 }
